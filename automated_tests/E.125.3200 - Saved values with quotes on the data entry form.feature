@@ -12,27 +12,27 @@ Feature: E.125.3200 - The system shall keep change highlighting accurate, shall 
     And I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Enhance reason for change - v1.1.2"
+    Then I should NOT see "Enhance reason for change - v1.1.3"
     When I click on the button labeled "Enable a module"
     And I wait for 2 seconds
     Then I should see "Available Modules"
     And I click on the button labeled "Enable" in the row labeled "Enhance reason for change"
     And I wait for 1 second
     And I click on the button labeled "Enable"
-    Then I should see "Enhance reason for change - v1.1.2"
+    Then I should see "Enhance reason for change - v1.1.3"
 
   Scenario: Enable external module in project with change highlighting
     Given I create a new project named "E.125.3200" by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "fixtures/cdisc_files/E1253200.xml", and clicking the "Create Project" button
     And I click on the second link labeled "Manage"
     Then I should see "External Modules - Project Module Manager"
     When I click on the button labeled "Enable a module"
-    And I click on the button labeled "Enable" in the row labeled "Enhance reason for change - v1.1.2"
-    Then I should see "Enhance reason for change - v1.1.2"
+    And I click on the button labeled "Enable" in the row labeled "Enhance reason for change - v1.1.3"
+    Then I should see "Enhance reason for change - v1.1.3"
     When I click on the button labeled "Configure"
     Then I should see "Configure Module"
     And I check the checkbox labeled "When checked, any change to a field will highlight its row's right border"
     Then I click on the button labeled "Save"
-    And I should see "Enhance reason for change - v1.1.2"
+    And I should see "Enhance reason for change - v1.1.3"
 
     # Test_User1 can open the project but cannot save system settings
     Given I click on the link labeled "User Rights"
@@ -119,4 +119,4 @@ Feature: E.125.3200 - The system shall keep change highlighting accurate, shall 
     And I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Enhance reason for change - v1.1.2"
+    Then I should NOT see "Enhance reason for change - v1.1.3"
