@@ -234,7 +234,7 @@ The following items from the Enhancement Plan (see [ENHANCEMENT_PLAN.md](ENHANCE
 ## File Structure
 
 ```
-enhance_reason_for_change_v1.1.2/
+enhance_reason_for_change_v1.1.3/
 ├── EnhanceReasonForChangeModule.php    # Main module class
 ├── config.json                          # Module configuration
 ├── README.md                            # User documentation
